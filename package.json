@@ -1,6 +1,6 @@
 {
   "name": "@handijitcom/forms",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zod-based client forms for React: a typed, headless form store with field-level subscriptions, accessible error handling, binders for the @handijitcom/ui field components and Turkish input formats.",
   "author": "Ahmet ilhan <ahmetilhan.dev@gmail.com>",
   "license": "MIT",
@@ -108,7 +108,7 @@
   ],
   "peerDependencies": {
     "@handijitcom/tr": "^1.0.0",
-    "@handijitcom/ui": "^3.0.0",
+    "@handijitcom/ui": "^3.0.0 || ^4.0.0",
     "react": ">=18",
     "zod": "^4.0.0"
   },
@@ -124,7 +124,7 @@
     "@arethetypeswrong/cli": "^0.18.5",
     "@handijitcom/config": "^1.0.0",
     "@handijitcom/tr": "^1.0.0",
-    "@handijitcom/ui": "^3.0.0",
+    "@handijitcom/ui": "^4.0.0",
     "@handijitcom/utils": "^1.0.0",
     "@rollup/plugin-typescript": "^12.3.0",
     "@testing-library/dom": "^10.4.2",

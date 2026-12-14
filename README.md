@@ -49,12 +49,12 @@ Turkish input formats sit on [`@handijitcom/tr`](https://www.npmjs.com/package/@
 
 ## Requirements
 
-| Peer              | Range    | Needed for                                |
-| ----------------- | -------- | ----------------------------------------- |
-| `react`           | `>=18`   | everything                                |
-| `zod`             | `^4.0.0` | everything (classic `zod` and `zod/mini`) |
-| `@handijitcom/ui` | `^3.0.0` | `@handijitcom/forms/ui` only (optional)   |
-| `@handijitcom/tr` | `^1.0.0` | `@handijitcom/forms/tr` only (optional)   |
+| Peer              | Range                | Needed for                                |
+| ----------------- | -------------------- | ----------------------------------------- |
+| `react`           | `>=18`               | everything                                |
+| `zod`             | `^4.0.0`             | everything (classic `zod` and `zod/mini`) |
+| `@handijitcom/ui` | `^3.0.0 \|\| ^4.0.0` | `@handijitcom/forms/ui` only (optional)   |
+| `@handijitcom/tr` | `^1.0.0`             | `@handijitcom/forms/tr` only (optional)   |
 
 The build targets ES2022: Electron, and evergreen browsers for the sites and panels. The tooling
 needs Node 24 or later.

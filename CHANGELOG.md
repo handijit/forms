@@ -7,6 +7,13 @@ and the package follows [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-15
+
+### Changed
+
+- Accepts the new majors; tests and the smoke test run against ui 4 and app-kit 2. Peers:
+  `@handijitcom/ui` `^3.0.0 || ^4.0.0`.
+
 ## [1.0.0] - 2026-11-27
 
 First release under the `@handijitcom` scope: `@handijit/forms` 1.1.0 (deprecated with the old
